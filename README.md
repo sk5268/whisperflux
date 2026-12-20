@@ -6,6 +6,8 @@
 >
 > **Real-world use:** I have used it daily for more than 20 days with no rate-limit problems or other issues, and I only edit the output about 1 time in 20. That is one person's experience on one setup, not a guarantee.
 >
+> **Deliberately bare:** no beeps, no floating icon or any other indicator while you record, and no settings window. Configuration is environment variables and a key file only. It is an ultra-trimmed-down niche app, and I wanted it as lightweight as possible.
+>
 > Whisper Flux is an independent hobby project and is not affiliated with or endorsed by Whisperflow. The code and binaries still use the internal name `flowlite`.
 
 Hold **Fn** (🌐), talk, let go: your speech is transcribed with [Groq](https://groq.com) Whisper, cleaned up (punctuation, lists, line breaks) and pasted at the cursor in whatever app you're using. macOS only, no menu bar icon, no Dock icon, almost no memory.
