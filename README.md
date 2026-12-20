@@ -37,7 +37,6 @@ Measured on macOS 27.3 (Apple Silicon) with `footprint <pid>`, which reports the
 |---|---|---|
 | **Idle**: no use for more than 180 s | listener only | **about 2.6 MB** |
 | **Warm**: within 180 s of the last dictation | listener + worker | **about 11 MB** (2.6 + 8.2 to 9.1) |
-| **Recording** | listener + worker + audio buffer | about 12 MB (estimated, not measured) |
 
 - The audio buffer starts at 1 MiB and grows at 32 KB per second of speech (16 kHz, 16-bit, mono). A 30 s dictation is about 1 MB.
 - After a dictation the worker stays up for `FLOW_KEEP_WARM` seconds so the next press has no startup delay, then exits and the memory is released.
