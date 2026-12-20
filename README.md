@@ -4,6 +4,8 @@
 >
 > It is built for people who know what they want and what they are doing: you are comfortable with a terminal, API keys, code signing and macOS permissions, and you accept an occasional miss in exchange for something tiny and hackable. **It is not for a general audience.** If you want a polished, set-and-forget dictation tool, use Whisperflow.
 >
+> **Real-world use:** I have used it daily for more than 20 days with no rate-limit problems or other issues, and I only edit the output about 1 time in 20. That is one person's experience on one setup, not a guarantee.
+>
 > Whisper Flux is an independent hobby project and is not affiliated with or endorsed by Whisperflow. The code and binaries still use the internal name `flowlite`.
 
 Hold **Fn** (🌐), talk, let go: your speech is transcribed with [Groq](https://groq.com) Whisper, cleaned up (punctuation, lists, line breaks) and pasted at the cursor in whatever app you're using. macOS only, no menu bar icon, no Dock icon, almost no memory.
